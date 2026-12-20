@@ -2,7 +2,7 @@
 
 A 12-table MySQL InnoDB relational database designed for the **Nexora** e-commerce management platform.
 
-**Team:** Yash Sorathiya (25BCB015) & Parv Doshi (25BCB014)  
+**Team:** Yash Sorathiya & Parv Doshi  
 **Course:** Database Management Systems (B.Tech CSBS, PDEU)
 
 ## Repository Contents
